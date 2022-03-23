@@ -1,4 +1,3 @@
-## Index
 ![Dark](https://user-images.githubusercontent.com/12748752/159751021-3209cbcd-844e-449e-80b0-232412ca0789.png)
 
 ### What is Data Augmentation or Training Set Expansion?

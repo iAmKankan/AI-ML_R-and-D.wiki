@@ -52,7 +52,7 @@ NLP data augmentation methods provided in the following projects:
    * Random insertion, 
    * Random swap  
    * Random deletion. 
-* On five text classification tasks, we show that EDA improves performance for both convolutional and recurrent neural networks. EDA demonstrates particularly strong results for smaller datasets; on average, across five datasets, training with EDA while using only 50% of the available training set achieved the same accuracy as normal training with all available data. We also performed extensive ablation stud
+* On five text classification tasks, we show that EDA improves performance for both convolutional and recurrent neural networks. EDA demonstrates particularly strong results for smaller datasets; on average, across five datasets, training with EDA while using only 50% of the available training set achieved the same accuracy as normal training with all available data.
 ### [NLPAug](https://github.com/makcedward/nlpaug)
 * NLPAug helps you with augmenting NLP for your machine learning projects. Let’s see how we can use this library to perform data augmentation.
 * NLPAug offers three types of augmentation:
